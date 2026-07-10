@@ -192,25 +192,3 @@ outputs/roi_<model_mode>/output.avi
 The YOLO detector first detects people in each video frame. Each person bounding box is converted to the format required by DeepSort. DeepSort assigns a stable tracking ID to each person. For ROI counting, the system checks whether the center point of each tracked person is inside the selected ROI. A transition from outside to inside increases the `In` count, while a transition from inside to outside increases the `Out` count.
 
 The UI reuses the ROI and tracking logic from `roi_enter_exit.py`, so the script pipeline and the UI use the same model settings, confidence threshold, class filter, and DeepSort configuration.
-
-## Submission Notes
-
-For GitHub submission, do not upload unnecessary generated files if the repository becomes too large.
-
-Recommended to include:
-
-- Source code
-- `README.md`
-- `requirements.txt`
-- Training script and dataset config
-- Final model `best.pt`, or a download link if the file is too large
-- Key result files such as `results.csv` and `results.png`
-
-Usually not necessary to include:
-
-- All intermediate epoch weights
-- Python cache files
-- Large generated output videos
-- Dataset cache files
-
-If GitHub rejects large files, use Git LFS, GitHub Releases, or an external download link for model weights and videos.
