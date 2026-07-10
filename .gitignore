@@ -1,0 +1,24 @@
+﻿__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated results
+**/outputs/
+**/runs/**/weights/epoch*.pt
+**/runs/**/weights/last.pt
+**/*.cache
+screenshot_*.png
+
+# Large local datasets can be kept locally or shared separately.
+# Uncomment this if the dataset is too large for GitHub:
+# 6.25/library_data_mixed/
+6.25/person_only_mixed_runtime.yaml
+
